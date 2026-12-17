@@ -17,16 +17,16 @@ Neste guia, você vai entender o que entra nessa conta e o que perguntar antes d
 Quando uma empresa compara opções, é comum olhar apenas o valor do aluguel ou da diária. Mas a conta real soma outros itens:
 
 - **Hospedagem:** quarto, cama, banheiro, cozinha e áreas comuns.
-- **Mobiliário e enxoval:** camas, colchões, roupas de cama, toalhas e armários.
+- **Mobiliário:** camas, colchões, roupas de cama, toalhas e armários.
 - **Contas:** água, energia e internet.
-- **Limpeza:** quartos, banheiros e áreas comuns, com a frequência necessária.
+- **Limpeza:** quartos, banheiros e áreas comuns.
 - **Alimentação:** café da manhã, refeições e deslocamento até o local de comida.
 - **Lavanderia:** estrutura própria, máquina compartilhada ou serviço de parceiro.
 - **Gestão:** alguém para receber a equipe, resolver ocorrências e cobrar regras de convivência.
 - **Deslocamento:** tempo e custo entre o alojamento e a frente de trabalho.
-- **Contrato e risco:** prazo, pagamento, troca de ocupantes e responsabilidade por danos.
+- **Contrato:** prazo e forma de pagamento.
 
-Esses itens mudam de peso conforme o período. Em uma diária, o enxoval e a limpeza pesam mais. Em um contrato de vários meses, a gestão, a manutenção e o consumo de água e energia passam a fazer diferença.
+Esses itens mudam de peso conforme o período. Em uma diária, roupa de cama e limpeza pesam mais. Em um contrato de vários meses, a gestão, a manutenção e o consumo de água e energia passam a fazer diferença.
 
 ## Hotel, casa alugada ou alojamento empresarial?
 
@@ -52,38 +52,27 @@ Você não precisa de uma planilha complicada. Comece respondendo:
 
 1. **Quantas pessoas vêm para Luís Eduardo Magalhães?**
 2. **Por quanto tempo a equipe fica?**
-3. **Como os quartos serão ocupados?** Individual, duplo, triplo, quádruplo ou quarto grande para 6 a 8 pessoas.
-4. **O que precisa estar incluso?** Roupa de cama, toalha, limpeza, troca de enxoval, internet, cozinha e estacionamento.
+3. **Como os quartos serão ocupados?** Quartos para até 4 pessoas ou quartos grandes para equipes.
+4. **O que precisa estar incluso?** Cama montada, roupa de cama, internet, cozinha equipada e limpeza.
 5. **O que será pago à parte?** Alimentação, café da manhã, lavanderia e extras.
-6. **Quem será o contato da empresa?** Alguém precisa centralizar a chegada, a troca de ocupantes e as ocorrências.
+6. **Quem será o contato da empresa?** Alguém precisa centralizar a comunicação com a equipe.
 
 Com essas respostas, peça uma proposta detalhada e compare o custo total por pessoa e por mês, não apenas o valor do quarto.
 
 ## O que perguntar antes de fechar
 
 - **O banheiro é privativo ou coletivo?** Essa diferença muda o preço e a experiência da equipe.
-- **Quantas camas existem por quarto e qual a capacidade real?** Capacidade física não é o mesmo que capacidade confortável.
-- **O que está incluso na proposta?** Peça a lista por escrito e confirme a frequência de limpeza e de troca de enxoval.
+- **Como são os quartos e quantas pessoas cabem em cada um?** Pergunte pela configuração de que a equipe precisa.
+- **O que está incluso na proposta?** Peça a lista por escrito.
 - **A alimentação está inclusa?** Se não estiver, quais parceiros atendem a região e como funciona o pagamento?
 - **Há lavanderia?** Pergunte se é própria, compartilhada ou por parceiro, e qual o custo por ciclo ou pacote.
-- **Como funciona o contrato?** Prazo, forma de pagamento, caução, troca de ocupante, cancelamento e responsabilidade por danos.
+- **Como funciona o contrato?** Prazo, forma de pagamento e regras de troca de ocupantes.
 - **Existe responsável local?** Quem a equipe procura em caso de dúvida ou ocorrência?
 - **Quais são as regras de convivência?** Silêncio, visitas, fumo, álcool e uso da cozinha.
 
 ## A estrutura da TopFácil em Luís Eduardo Magalhães
 
-A TopFácil Alojamentos fica na Rua Paulo Afonso, 1059 — Santa Cruz I, perto da Feira do Santa Cruz I. O prédio tem:
-
-- 12 quartos, divididos em lados A e B com 6 quartos cada.
-- 10 quartos padrão para até 4 pessoas e 2 quartos grandes (1A e 1B) para 6 a 8 pessoas.
-- Capacidade física total de 52 a 56 pessoas, conforme a configuração.
-- Banheiros coletivos organizados por corredor, com água quente. Não há banheiro privativo nem suíte.
-- Duas cozinhas/copas equipadas de uso comum e Wi-Fi.
-- Sem refeitório próprio: a alimentação é feita por restaurantes e marmitarias parceiras, à parte.
-
-O pacote empresarial prevê cama montada, roupa de cama e toalha na entrada, armário individual, limpeza programada, troca de roupa de cama, internet, cozinha, responsável local e comunicação com o gestor. A composição final e a frequência dos serviços são confirmadas na proposta e no contrato. Lavanderia e alimentação ficam à parte, por parceiros ou pacote.
-
-A obra está em acabamento final, com lançamento previsto para janeiro/fevereiro de 2027.
+A TopFácil fica na Rua Paulo Afonso, 1059 — Santa Cruz I, com quartos para até 4 pessoas, quartos grandes para equipes, banheiros coletivos por corredor, com água quente, cozinha equipada e Wi-Fi. Veja a [página para empresas](/empresas/) para conhecer a proposta. A obra está em acabamento final, com lançamento previsto para janeiro/fevereiro de 2027.
 
 ## Próximo passo
 

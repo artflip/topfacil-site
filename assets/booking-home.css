@@ -45,8 +45,11 @@ html:has(.booking-home){scroll-snap-type:none}.booking-home{background:#f5f4ee}.
 @media(max-width:800px){.proposal-grid{grid-template-columns:1fr}.proposal-card{padding:18px}}
 .photo-grid{grid-template-columns:1fr 1fr;height:auto}
 .photo-open{height:210px}
-.photo-open.photo-main{grid-column:1/-1;height:auto;aspect-ratio:1166/656}
+.photo-open.photo-main{grid-column:1/-1;height:auto;aspect-ratio:2000/1045}
+.period-options{grid-template-columns:repeat(4,1fr)}
 @media(max-width:800px){
-.photo-grid{display:flex;height:auto;grid-template-columns:none}
+.photo-grid{display:flex;align-items:flex-start;height:auto;grid-template-columns:none}
 .photo-open,.photo-open.photo-main{flex:0 0 100%;height:auto;aspect-ratio:16/9}
+.photo-open.photo-main{aspect-ratio:2000/1045}
+.period-options{grid-template-columns:1fr 1fr}
 }
