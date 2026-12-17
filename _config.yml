@@ -26,3 +26,4 @@ exclude:
   - docs
   - scripts
   - vendor
+  - fotos-selecionadas

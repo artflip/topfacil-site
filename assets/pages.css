@@ -1,6 +1,10 @@
 .content-page{background:#f5f4ee}
 .page-main{max-width:1120px;margin:0 auto;padding:36px 7vw 56px}
 .page-hero{padding:6px 0 30px;border-bottom:1px solid #d4d6cd}
+.page-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:center}
+.page-hero-copy{min-width:0}
+.page-hero-media{margin:0;border-radius:6px;overflow:hidden;background:#d3d6ce}
+.page-hero-media img{display:block;width:100%;height:auto;aspect-ratio:1166/656;object-fit:cover}
 .page-hero .eyebrow{color:#53605b;margin-bottom:12px}
 .page-hero h1{font-family:var(--display);font-size:clamp(32px,4.6vw,52px);font-weight:500;line-height:1.08;letter-spacing:-1.8px;margin:0 0 16px}
 .page-hero .lead{font-size:16px;line-height:1.8;color:#54605e;max-width:760px;margin:0}
@@ -42,6 +46,8 @@
 .page-links a{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:800px){
   .page-main{padding:26px 6vw 42px}
+  .page-hero-grid{grid-template-columns:1fr;gap:20px}
+  .page-hero-media{order:-1}
   .page-grid{grid-template-columns:1fr}
   .page-cta{display:block;padding:22px}
   .page-cta .page-actions{margin-top:18px}

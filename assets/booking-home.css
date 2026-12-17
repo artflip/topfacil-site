@@ -43,3 +43,10 @@ html:has(.booking-home){scroll-snap-type:none}.booking-home{background:#f5f4ee}.
 .proposal-card-company:hover{background:#f4ddb8}
 .proposal-link{font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:800px){.proposal-grid{grid-template-columns:1fr}.proposal-card{padding:18px}}
+.photo-grid{grid-template-columns:1fr 1fr;height:auto}
+.photo-open{height:210px}
+.photo-open.photo-main{grid-column:1/-1;height:auto;aspect-ratio:1166/656}
+@media(max-width:800px){
+.photo-grid{display:flex;height:auto;grid-template-columns:none}
+.photo-open,.photo-open.photo-main{flex:0 0 100%;height:auto;aspect-ratio:16/9}
+}

@@ -44,6 +44,9 @@ _versoes/
 # Relatórios locais do impeccable
 .impeccable/
 
+# Fotos originais selecionadas para tratamento (não publicar)
+fotos-selecionadas/
+
 # Jekyll
 _site/
 .jekyll-cache/

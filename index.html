@@ -12,7 +12,7 @@
   <meta property="og:title" content="TopFácil — Hospedagem em LEM por dia, semana ou mês">
   <meta property="og:description" content="Acomodações novas e preço acessível em Luís Eduardo Magalhães. Consulte sua estadia por dia, semana ou mês.">
   <meta property="og:url" content="https://topfacilalojamentos.com.br/">
-  <meta property="og:image" content="https://topfacilalojamentos.com.br/assets/estrutura-completa.webp">
+  <meta property="og:image" content="https://topfacilalojamentos.com.br/assets/fotos-reais/fachada-frontal.webp">
   <meta property="og:site_name" content="TopFácil Alojamentos">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     "name": "TopFácil Alojamentos",
     "url": "https://topfacilalojamentos.com.br/",
     "logo": "https://topfacilalojamentos.com.br/assets/topfacil-logo.png",
-    "image": "https://topfacilalojamentos.com.br/assets/estrutura-completa.webp",
+    "image": "https://topfacilalojamentos.com.br/assets/fotos-reais/fachada-frontal.webp",
     "description": "Hospedagem e alojamento em Luís Eduardo Magalhães, Bahia. Duas propostas no mesmo prédio: quarto fechado para hóspedes individuais e alojamento para equipes de empresas, com diária, semanal, quinzenal e mensal.",
     "telephone": "+55 77 99856-0022",
     "email": "comercial@topfacilalojamentos.com.br",
@@ -78,11 +78,12 @@
     <div class="property-content">
       <section id="fotos" class="photo-section" aria-label="Fotos das acomodações">
         <div class="photo-grid">
-          <button type="button" class="photo-open" data-photo="0" aria-label="Ampliar foto de referência do dormitório"><img src="/assets/dormitorio-referencia.webp" width="1200" height="800" alt="Referência visual de dormitório com beliches" fetchpriority="high"><span>Ampliar foto ↗</span></button>
-          <button type="button" class="photo-open" data-photo="1" aria-label="Ver foto de referência do quarto"><img src="/assets/quarto-referencia.webp" width="1200" height="800" alt="Referência visual de quarto com camas individuais" loading="lazy"><span>Ver foto ↗</span></button>
+          <button type="button" class="photo-open photo-main" data-photo="0" data-title="Foto da fachada" data-note="Fachada da TopFácil Alojamentos na Rua Paulo Afonso, 1059, Santa Cruz I." aria-label="Ampliar foto da fachada"><img src="/assets/fotos-reais/fachada-frontal.webp" width="1166" height="656" alt="Fachada da TopFácil Alojamentos na Rua Paulo Afonso, 1059, Santa Cruz I, Luís Eduardo Magalhães" fetchpriority="high"><span>Ampliar foto ↗</span></button>
+          <button type="button" class="photo-open" data-photo="1" data-title="Foto ilustrativa de referência" data-note="Imagem ilustrativa. Não representa a acomodação TopFácil." aria-label="Ampliar foto ilustrativa do dormitório"><img src="/assets/dormitorio-referencia.webp" width="1200" height="800" alt="Referência visual de dormitório com beliches" loading="lazy"><span>Foto ilustrativa ↗</span></button>
+          <button type="button" class="photo-open" data-photo="2" data-title="Foto ilustrativa de referência" data-note="Imagem ilustrativa. Não representa a acomodação TopFácil." aria-label="Ampliar foto ilustrativa do quarto"><img src="/assets/quarto-referencia.webp" width="1200" height="800" alt="Referência visual de quarto com camas individuais" loading="lazy"><span>Foto ilustrativa ↗</span></button>
         </div>
-        <div class="gallery-controls"><button type="button" id="previousPhoto" aria-label="Foto anterior">←</button><span id="photoCount" aria-live="polite">1 / 2</span><span>Deslize para ver mais</span><button type="button" id="nextPhoto" aria-label="Próxima foto">→</button></div>
-        <p class="photo-caption">Fotos ilustrativas de referência. Serão substituídas por fotos reais das acomodações.</p>
+        <div class="gallery-controls"><button type="button" id="previousPhoto" aria-label="Foto anterior">←</button><span id="photoCount" aria-live="polite">1 / 3</span><span>Deslize para ver mais</span><button type="button" id="nextPhoto" aria-label="Próxima foto">→</button></div>
+        <p class="photo-caption">Foto principal: fachada real da TopFácil Alojamentos. As fotos dos quartos são ilustrativas de referência e serão substituídas por fotos reais das acomodações.</p>
       </section>
 
       <nav class="property-tabs" aria-label="Informações da hospedagem">
@@ -202,7 +203,7 @@
   </section>
 </main>
 <dialog id="bookingDialog" aria-labelledby="bookingTitle"><div class="booking-dialog-header"><span>SUA ESTADIA</span><button type="button" id="closeBooking" aria-label="Fechar consulta">Fechar ×</button></div><div id="bookingDialogContent"></div></dialog>
-<dialog id="photoDialog" aria-labelledby="photoTitle"><div class="photo-dialog-top"><span id="photoTitle">Foto de referência</span><button type="button" id="closePhoto" aria-label="Fechar foto">Fechar ×</button></div><img id="largePhoto" src="/assets/dormitorio-referencia.webp" alt="Referência visual de dormitório com beliches"><p>Imagem ilustrativa. Não representa a acomodação TopFácil.</p></dialog>
+<dialog id="photoDialog" aria-labelledby="photoTitle"><div class="photo-dialog-top"><span id="photoTitle">Foto da fachada</span><button type="button" id="closePhoto" aria-label="Fechar foto">Fechar ×</button></div><img id="largePhoto" src="/assets/fotos-reais/fachada-frontal.webp" alt="Fachada da TopFácil Alojamentos na Rua Paulo Afonso, 1059, Santa Cruz I, Luís Eduardo Magalhães"><p id="photoNote">Fachada da TopFácil Alojamentos na Rua Paulo Afonso, 1059, Santa Cruz I.</p></dialog>
 <footer class="site-footer"><div class="shell"><div class="footer-top"><p>Hospedagem acessível.<br>Pelo tempo que precisar.</p><a href="/#contato" class="footer-cta">Vamos conversar ↗</a></div><div class="footer-grid"><nav aria-label="Navegação do rodapé"><span class="eyebrow">EXPLORE</span><a href="/#acomodacoes">Acomodações</a><a href="/#estadias">Diária, semana e mês</a><a href="/mensal/">Hospedagem mensal</a><a href="/empresas/">Para empresas</a><a href="/guia/">Guia</a><a href="/blog/">Blog</a></nav><div><span class="eyebrow">FALE COM A TOPFÁCIL</span><a href="mailto:comercial@topfacilalojamentos.com.br">comercial@topfacilalojamentos.com.br</a><a href="https://wa.me/5577998560022">WhatsApp: (77) 99856-0022 ↗</a><a href="https://www.instagram.com/topfacilalojamentos/" target="_blank" rel="noopener">Instagram: @topfacilalojamentos ↗</a><a href="https://www.google.com/maps?cid=17654978678467889165">Rua Paulo Afonso, 1059 — Santa Cruz I<br>Luís Eduardo Magalhães – BA · CEP 47855-312 ↗</a></div><div class="footer-location"><span class="location-cross" aria-hidden="true">✳</span><span>PARA PESSOAS.<br>PARA EQUIPES. PARA VOCÊ.</span></div></div><div class="footer-wordmark" aria-hidden="true">TopFácil<span>↗</span></div><div class="footer-bottom"><span>© <span data-year>2026</span> TopFácil Alojamentos</span><span>Feito para receber. Pensado para facilitar.</span></div></div></footer>
 <a class="mobile-contact" href="#contato">Consultar estadia <span>↗</span></a>
 </body>

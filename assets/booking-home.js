@@ -26,8 +26,8 @@ function updateSummary(){
  if(arrival.value&&departure.value&&departure.value>arrival.value){const nights=Math.round((Date.parse(departure.value)-Date.parse(arrival.value))/86400000);selectedPeriod=nights+' noite'+(nights===1?'':'s');summary.textContent=selectedPeriod+' · valores e vagas confirmados no atendimento.';}
  else {selectedPeriod=preferredPeriod;summary.textContent=selectedPeriod==='A definir'?'Datas em aberto? Você também pode consultar sem preenchê-las.':'Interesse em estadia '+selectedPeriod.toLowerCase()+'. Informe as datas se já souber.';}
 }
-const dialog=document.getElementById('photoDialog');const large=document.getElementById('largePhoto');
-document.querySelectorAll('.photo-open').forEach(button=>button.addEventListener('click',()=>{const img=button.querySelector('img');large.src=img.src;large.alt=img.alt;dialog.showModal();}));
+const dialog=document.getElementById('photoDialog');const large=document.getElementById('largePhoto');const photoTitle=document.getElementById('photoTitle');const photoNote=document.getElementById('photoNote');
+document.querySelectorAll('.photo-open').forEach(button=>button.addEventListener('click',()=>{const img=button.querySelector('img');large.src=img.src;large.alt=img.alt;photoTitle.textContent=button.dataset.title||'Foto';photoNote.textContent=button.dataset.note||'';dialog.showModal();}));
 document.getElementById('closePhoto').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
 
@@ -54,8 +54,8 @@ document.addEventListener('click',event=>{
 },true);
 mobileLayout.addEventListener('change',syncBookingLayout);syncBookingLayout();
 if(mobileLayout.matches&&location.hash==='#contato')openBooking(mobile);
-const gallery=document.querySelector('.photo-grid');
-function updateGallery(){const index=Math.round(gallery.scrollLeft/(gallery.clientWidth+8));document.getElementById('photoCount').textContent=(index+1)+' / 2';document.getElementById('previousPhoto').disabled=index===0;document.getElementById('nextPhoto').disabled=index===1;}
+const gallery=document.querySelector('.photo-grid');const photos=[...document.querySelectorAll('.photo-open')];
+function updateGallery(){const index=Math.min(photos.length-1,Math.round(gallery.scrollLeft/(gallery.clientWidth+8)));document.getElementById('photoCount').textContent=(index+1)+' / '+photos.length;document.getElementById('previousPhoto').disabled=index===0;document.getElementById('nextPhoto').disabled=index>=photos.length-1;}
 function slidePhoto(direction){gallery.scrollBy({left:direction*(gallery.clientWidth+8),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
 document.getElementById('previousPhoto').addEventListener('click',()=>slidePhoto(-1));document.getElementById('nextPhoto').addEventListener('click',()=>slidePhoto(1));gallery.addEventListener('scroll',updateGallery,{passive:true});window.addEventListener('resize',updateGallery);updateGallery();
 const tabs=[...document.querySelectorAll('.property-tabs a')];
