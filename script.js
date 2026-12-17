@@ -119,7 +119,7 @@ contactForm.addEventListener('submit', async event => {
     status.textContent = 'Solicitação enviada! A equipe TopFácil recebeu seus dados para entrar em contato.';
   } catch {
     status.classList.add('error');
-    status.textContent = 'Não foi possível confirmar o envio. Seus dados continuam preenchidos. Tente novamente ou escreva para contato@topfacilalojamentos.com.br.';
+    status.textContent = 'Não foi possível confirmar o envio. Seus dados continuam preenchidos. Tente novamente ou escreva para comercial@topfacilalojamentos.com.br.';
   } finally {
     clearTimeout(timeout);
     submitting = false;

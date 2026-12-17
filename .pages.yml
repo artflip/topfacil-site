@@ -38,6 +38,11 @@ content:
         label: Categoria
         type: string
         default: Alojamentos
+      - name: guide
+        label: Publicar também no Guia
+        description: Ligue para o artigo aparecer na página /guia/.
+        type: boolean
+        default: false
       - name: image
         label: Imagem de capa (opcional)
         type: image

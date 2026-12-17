@@ -13,7 +13,7 @@ form.addEventListener('submit',event=>{
  const format=value=>value?value.split('-').reverse().join('/'):'ainda sem data definida';
  const message=`Olá, TopFácil! Gostaria de consultar valores e disponibilidade para uma estadia.\nPessoas: ${document.getElementById('guestCount').value}\nPeríodo: ${selectedPeriod}\nEntrada: ${format(arrival.value)}\nSaída: ${format(departure.value)}\nPodem me informar as opções de acomodação, o que está incluído e as condições?`;
  const email=event.submitter?.value==='email';
- location.assign(email?'mailto:contato@topfacilalojamentos.com.br?subject='+encodeURIComponent('Consulta de hospedagem — TopFácil')+'&body='+encodeURIComponent(message):'https://wa.me/5577998560022?text='+encodeURIComponent(message));
+ location.assign(email?'mailto:comercial@topfacilalojamentos.com.br?subject='+encodeURIComponent('Consulta de hospedagem — TopFácil')+'&body='+encodeURIComponent(message):'https://wa.me/5577998560022?text='+encodeURIComponent(message));
 });
 const mobile=document.querySelector('.mobile-contact');
 const heroCta=document.querySelector('.hero-booking-cta');

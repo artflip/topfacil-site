@@ -1,0 +1,51 @@
+.content-page{background:#f5f4ee}
+.page-main{max-width:1120px;margin:0 auto;padding:36px 7vw 56px}
+.page-hero{padding:6px 0 30px;border-bottom:1px solid #d4d6cd}
+.page-hero .eyebrow{color:#53605b;margin-bottom:12px}
+.page-hero h1{font-family:var(--display);font-size:clamp(32px,4.6vw,52px);font-weight:500;line-height:1.08;letter-spacing:-1.8px;margin:0 0 16px}
+.page-hero .lead{font-size:16px;line-height:1.8;color:#54605e;max-width:760px;margin:0}
+.page-address{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.7;color:#53605b;margin:18px 0 0}
+.page-address svg{width:17px;height:17px;flex-shrink:0;margin-top:2px}
+.page-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.page-actions .action{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:14px 18px;border:0;border-radius:4px;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}
+.page-actions .primary{background:#f0b65d;color:#182124}
+.page-actions .primary:hover{background:#f7c47b}
+.page-actions .email-action{background:#fff;color:#182124;border:1px solid #b5bfb6}
+.page-actions .email-action:hover{background:#eef0e9}
+.page-section{padding:30px 0;border-bottom:1px solid #d4d6cd}
+.page-section h2{font-family:var(--display);font-size:clamp(24px,3vw,32px);font-weight:500;letter-spacing:-.8px;line-height:1.2;margin:0 0 14px}
+.page-section h3{font-size:18px;font-weight:600;letter-spacing:-.3px;margin:0 0 8px}
+.page-section p,.page-section li{font-size:14px;line-height:1.8;color:#54605e}
+.page-section p{margin:0 0 14px}
+.page-section ul,.page-section ol{margin:0;padding-left:20px}
+.page-section li{margin:7px 0}
+.page-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.page-card{border:1px solid #ccd1c8;border-radius:6px;padding:20px;background:#fff}
+.page-card h3{font-size:17px;margin-bottom:8px}
+.page-card p,.page-card li{font-size:13px;line-height:1.75;margin:0}
+.page-card ul{padding-left:18px}
+.page-note{background:#e9ece3;border-radius:6px;padding:18px 20px;margin-top:18px}
+.page-note p{font-size:13px;margin:0}
+.page-cta{background:#f0b65d;border-radius:6px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:26px;scroll-margin-top:100px}
+.page-cta .eyebrow{color:#594b32;margin-bottom:8px}
+.page-cta h2{font-family:var(--display);font-size:clamp(24px,3vw,32px);font-weight:500;letter-spacing:-.8px;line-height:1.15;margin:0 0 10px}
+.page-cta p{font-size:14px;line-height:1.75;color:#454a3a;margin:0}
+.page-cta .page-actions{margin-top:0;flex-shrink:0}
+.page-cta .action{background:#182124;color:#fff;white-space:nowrap}
+.page-cta .action:hover{background:#253236}
+.page-cta .email-action{background:transparent;color:#182124;border-color:#182124}
+.page-faq details{padding:15px 0;border-top:1px solid #d4d6cd}
+.page-faq details:last-child{border-bottom:1px solid #d4d6cd}
+.page-faq summary{font-size:14px;font-weight:600;cursor:pointer;min-height:28px}
+.page-faq details p{font-size:13px;line-height:1.75;margin:10px 0 0}
+.page-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px;font-size:13px}
+.page-links a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:800px){
+  .page-main{padding:26px 6vw 42px}
+  .page-grid{grid-template-columns:1fr}
+  .page-cta{display:block;padding:22px}
+  .page-cta .page-actions{margin-top:18px}
+  .page-cta .action{width:100%}
+  .page-actions .action{width:100%}
+  .page-address{font-size:12px}
+}

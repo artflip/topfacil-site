@@ -4,19 +4,23 @@ Site institucional e de consulta da TopFácil Alojamentos em Luís Eduardo Magal
 
 ## Estrutura
 
-- `/` — página inicial para o público geral (hóspedes, estudantes e trabalhadores). Galeria, acomodações, períodos, localização e consulta de estadia.
-- `/empresas/` — página para empresas e equipes (a antiga página inicial publicada), com solução, economia e formulário de proposta.
+- `/` — página inicial para o público geral (hóspedes, estudantes e trabalhadores). Galeria, acomodações, períodos, localização, consulta de estadia e cards para as duas propostas.
+- `/mensal/` — página de hospedagem mensal para profissionais, estudantes e quem precisa de um quarto por mês.
+- `/empresas/` — página para empresas e equipes, com solução, capacidade, transparência, perguntas frequentes e contato para proposta.
+- `/guia/` — guia prático com artigos marcados com `guide: true` no front matter dos posts.
 - `/blog/` — blog em Jekyll (textos em `_posts`, layouts em `_layouts` e `_includes`).
+- `llms.txt` — resumo do negócio e das páginas para assistentes de IA.
 - `assets/` — CSS, JavaScript, imagens e bibliotecas locais (Bootstrap e Lucide em `assets/lib`).
 - `_versoes/` — arquivo das versões anteriores. Começa com `_` para não ser publicado pelo Jekyll.
-- `docs/` — notas de desenvolvimento e SEO.
+- `docs/` — notas de desenvolvimento, SEO e troca de fotos.
 
 Arquivos principais da home: `index.html`, `assets/booking-home.css`, `assets/booking-home.js`.
-Arquivos principais da página de empresas: `empresas/index.html`, `assets/experience.css`, `script.js`.
+Arquivos principais das páginas internas: `empresas/index.html`, `mensal/index.html`, `assets/pages.css`.
+Arquivos principais do guia/blog: `guia/index.html`, `_posts/`, `_layouts/blog.html`, `_layouts/post.html`, `assets/blog-v4.css`.
 
 ## Prévia local
 
-Página inicial e `/empresas/` são HTML estático e funcionam com qualquer servidor local:
+Página inicial, `/empresas/` e `/mensal/` são HTML estático e funcionam com qualquer servidor local:
 
 ```bash
 python3 -m http.server 8000
@@ -24,7 +28,7 @@ python3 -m http.server 8000
 
 Depois abra `http://127.0.0.1:8000/`.
 
-O blog depende do Jekyll. Para renderizá-lo:
+O guia, o blog e o sitemap dependem do Jekyll. Para renderizá-los:
 
 ```bash
 bundle install
