@@ -1,44 +1,110 @@
 ---
 layout: blog
-title: Blog TopFácil
-description: Ideias práticas para organizar alojamentos, simplificar a logística e cuidar da sua equipe.
+title: Blog TopFácil | Alojamento para empresas e profissionais em Luís Eduardo Magalhães
+description: Guias práticos sobre alojamento para empresas, equipes e profissionais em Luís Eduardo Magalhães.
 ---
 <section class="blog-hero">
   <div class="container">
-    <p class="eyebrow">BLOG TOPFÁCIL</p>
-    <h1>Boas decisões.<br><span>Começam aqui.</span></h1>
-    <p class="blog-intro">Alojamento, logística e equipe. Ideias para colocar sua operação em movimento.</p>
+    <p class="eyebrow">LUÍS EDUARDO MAGALHÃES · BA</p>
+    <h1>Blog TopFácil</h1>
+    <p class="blog-intro">Guias práticos sobre alojamento para empresas, equipes e profissionais em Luís Eduardo Magalhães.</p>
   </div>
 </section>
 <section class="container blog-list" aria-labelledby="artigos">
-  <div class="blog-section-heading"><h2 id="artigos">Últimos artigos</h2><span>DO PLANEJAMENTO À OPERAÇÃO</span></div>
-  {% assign articles = paginator.posts | default: site.posts %}
-  {% if articles.size > 0 %}
-  <div class="post-grid">
+  <div class="blog-section-heading">
+    <h2 id="artigos">Todos os artigos</h2>
+    <span>ALOJAMENTO E HOSPEDAGEM</span>
+  </div>
+  {% assign count_empresas = site.posts | where: "category", "Para empresas" | size %}
+  {% assign count_profissionais = site.posts | where: "category", "Para profissionais" | size %}
+  {% assign count_lem = site.posts | where: "category", "LEM e Bahia Farm Show" | size %}
+  {% assign count_bastidores = site.posts | where: "category", "Bastidores" | size %}
+  <div class="blog-filters" role="group" aria-label="Filtrar artigos por categoria">
+    <button class="blog-filter is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+    <button class="blog-filter cat-empresas" type="button" data-filter="Para empresas" aria-pressed="false"{% if count_empresas == 0 %} hidden{% endif %}><span class="cat-dot" aria-hidden="true"></span>Para empresas</button>
+    <button class="blog-filter cat-profissionais" type="button" data-filter="Para profissionais" aria-pressed="false"{% if count_profissionais == 0 %} hidden{% endif %}><span class="cat-dot" aria-hidden="true"></span>Para profissionais</button>
+    <button class="blog-filter cat-lem" type="button" data-filter="LEM e Bahia Farm Show" aria-pressed="false"{% if count_lem == 0 %} hidden{% endif %}><span class="cat-dot" aria-hidden="true"></span>LEM e Bahia Farm Show</button>
+    <button class="blog-filter cat-bastidores" type="button" data-filter="Bastidores" aria-pressed="false"{% if count_bastidores == 0 %} hidden{% endif %}><span class="cat-dot" aria-hidden="true"></span>Bastidores</button>
+  </div>
+  {% assign articles = site.posts %}
+  <div class="post-grid" id="postGrid">
     {% for post in articles %}
-    <article class="post-card{% if forloop.first %} featured-post{% endif %}">
+    {% assign cat_name = post.category | default: 'Alojamentos' %}
+    {% assign cat_class = 'cat-geral' %}
+    {% if cat_name == 'Para empresas' %}{% assign cat_class = 'cat-empresas' %}{% elsif cat_name == 'Para profissionais' %}{% assign cat_class = 'cat-profissionais' %}{% elsif cat_name == 'LEM e Bahia Farm Show' %}{% assign cat_class = 'cat-lem' %}{% elsif cat_name == 'Bastidores' %}{% assign cat_class = 'cat-bastidores' %}{% endif %}
+    <article class="post-card {{ cat_class }}" data-category="{{ cat_name | escape }}">
       {% if post.image and post.image != '' %}
-      <img class="post-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy" width="720" height="450">
-      {% else %}<div class="post-card-placeholder" aria-hidden="true"><span>TopFácil</span><span>Uma boa base.<br>Um novo começo.</span></div>{% endif %}
+      <img class="post-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy" width="720" height="405">
+      {% endif %}
       <div class="post-card-content">
-        <div class="post-meta"><span>{{ post.category | default: 'Alojamentos' | escape }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m/%Y' }}</time></div>
-        {% if post.published == false %}<p class="draft-label">Rascunho · somente na prévia</p>{% endif %}
+        {% if post.published == false %}<p class="draft-label">Rascunho · não publicado</p>{% endif %}
+        <div class="post-meta">
+          <span class="post-cat"><span class="cat-dot" aria-hidden="true"></span>{{ cat_name | escape }}</span>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m/%Y' }}</time>
+        </div>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        <p>{{ post.description | escape }}</p>
-        <span class="read-more" aria-hidden="true">Ler artigo <span>↗</span></span>
+        <p class="post-excerpt">{{ post.description | escape }}</p>
+        <span class="read-more" aria-hidden="true">Ler artigo <span aria-hidden="true">↗</span></span>
       </div>
     </article>
     {% endfor %}
   </div>
-  {% if paginator.total_pages > 1 %}
-  <nav class="blog-pagination" aria-label="Páginas de artigos">
-    {% if paginator.previous_page %}<a href="{{ paginator.previous_page_path | relative_url }}">← Anteriores</a>{% endif %}
-    <span>Página {{ paginator.page }} de {{ paginator.total_pages }}</span>
-    {% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">Próximos →</a>{% endif %}
-  </nav>
-  {% endif %}
-  {% else %}
-  <div class="blog-empty"><h3>Nosso próximo assunto começa aqui.</h3><p>Em breve, dicas e novidades para ajudar sua empresa a planejar melhor os alojamentos da equipe.</p></div>
-  {% endif %}
+  <div class="blog-empty" id="blogEmpty"{% if articles.size > 0 %} hidden{% endif %} aria-live="polite">
+    <h3>Em breve</h3>
+    <p>Ainda não há artigos nesta categoria.</p>
+  </div>
 </section>
 {% include blog-cta.html %}
+<script>
+(() => {
+  const buttons = [...document.querySelectorAll('.blog-filter')];
+  const cards = [...document.querySelectorAll('#postGrid .post-card')];
+  const heading = document.getElementById('artigos');
+  const empty = document.getElementById('blogEmpty');
+  if (!buttons.length) return;
+
+  const syncAvailableFilters = () => {
+    buttons.forEach((button) => {
+      const filter = button.dataset.filter;
+      if (filter === 'all') {
+        button.hidden = false;
+        return;
+      }
+      const hasPosts = cards.some((card) => card.dataset.category === filter);
+      button.hidden = !hasPosts;
+    });
+  };
+
+  const applyFilter = (filter) => {
+    const visibleCards = [];
+    cards.forEach((card) => {
+      card.classList.remove('is-featured');
+      const show = filter === 'all' || card.dataset.category === filter;
+      card.hidden = !show;
+      if (show) visibleCards.push(card);
+    });
+    if (visibleCards.length % 2 === 1) {
+      visibleCards[0].classList.add('is-featured');
+    }
+    if (heading) {
+      heading.textContent = filter === 'all' ? 'Todos os artigos' : filter;
+    }
+    buttons.forEach((button) => {
+      const active = button.dataset.filter === filter;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (empty) {
+      empty.hidden = visibleCards.length !== 0;
+      if (!visibleCards.length) {
+        const title = empty.querySelector('h3');
+        if (title) title.textContent = filter === 'all' ? 'Em breve' : `Em breve · ${filter}`;
+      }
+    }
+  };
+
+  syncAvailableFilters();
+  buttons.forEach((button) => button.addEventListener('click', () => applyFilter(button.dataset.filter)));
+  applyFilter('all');
+})();
+</script>

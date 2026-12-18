@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 Allow: /empresas/
 Allow: /mensal/
-Allow: /guia/
 Allow: /llms.txt
 
 Sitemap: https://topfacilalojamentos.com.br/sitemap.xml

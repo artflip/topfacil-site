@@ -7,10 +7,6 @@ timezone: America/Sao_Paulo
 permalink: /blog/:title/
 markdown: kramdown
 future: false
-paginate: 9
-paginate_path: "/blog/pagina/:num/"
-plugins:
-  - jekyll-paginate
 defaults:
   - scope:
       path: ""

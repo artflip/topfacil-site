@@ -4,7 +4,8 @@ description: Um roteiro simples para organizar a hospedagem dos trabalhadores
   antes de iniciar uma nova operação.
 date: 2026-09-21
 author: Equipe TopFácil
-category: Planejamento
+category: Para empresas
+cover_text: "Planeje a chegada"
 published: true
 ---
 Uma nova operação envolve muitas decisões. Entre prazos, deslocamentos e organização do trabalho, o alojamento da equipe merece atenção desde o início.

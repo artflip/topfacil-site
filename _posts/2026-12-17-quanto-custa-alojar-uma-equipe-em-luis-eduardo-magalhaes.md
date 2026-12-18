@@ -3,10 +3,9 @@ title: Quanto custa alojar uma equipe em Luís Eduardo Magalhães?
 description: Entenda quais custos entram na conta de alojar uma equipe em Luís Eduardo Magalhães e o que comparar entre hotel, casa alugada e alojamento empresarial.
 date: 2026-12-17
 author: Equipe TopFácil
-category: Guia
-guide: true
+category: Para empresas
 published: true
-permalink: /guia/quanto-custa-alojar-uma-equipe-em-luis-eduardo-magalhaes/
+permalink: /blog/quanto-custa-alojar-uma-equipe-em-luis-eduardo-magalhaes/
 ---
 Alojar uma equipe em Luís Eduardo Magalhães envolve mais do que escolher um lugar para dormir. O custo total depende do número de pessoas, do tempo de permanência, do que está incluído e de quanto trabalho a empresa precisa colocar na operação.
 

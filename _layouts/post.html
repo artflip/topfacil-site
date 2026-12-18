@@ -1,11 +1,16 @@
 ---
 layout: blog
 ---
+{% assign cat_name = page.category | default: 'Alojamentos' %}
+{% assign cat_class = 'cat-geral' %}
+{% if cat_name == 'Para empresas' %}{% assign cat_class = 'cat-empresas' %}{% elsif cat_name == 'Para profissionais' %}{% assign cat_class = 'cat-profissionais' %}{% elsif cat_name == 'LEM e Bahia Farm Show' %}{% assign cat_class = 'cat-lem' %}{% elsif cat_name == 'Bastidores' %}{% assign cat_class = 'cat-bastidores' %}{% endif %}
 <article class="article-shell">
   <header class="article-heading container">
     <a class="back-link" href="{{ '/blog/' | relative_url }}">← Todos os artigos</a>
     {% if page.published == false %}<p class="draft-label">Rascunho para revisão · este artigo não está publicado</p>{% endif %}
-    <p class="eyebrow">{{ page.category | default: 'Alojamentos' | escape }}</p>
+    <div class="article-meta-top {{ cat_class }}">
+      <span class="post-cat"><span class="cat-dot" aria-hidden="true"></span>{{ cat_name | escape }}</span>
+    </div>
     <h1>{{ page.title | escape }}</h1>
     <p class="article-description">{{ page.description | escape }}</p>
     <div class="article-byline"><span>{{ page.author | default: 'Equipe TopFácil' | escape }}</span><span aria-hidden="true">·</span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d/%m/%Y' }}</time></div>

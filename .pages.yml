@@ -37,12 +37,7 @@ content:
       - name: category
         label: Categoria
         type: string
-        default: Alojamentos
-      - name: guide
-        label: Publicar também no Guia
-        description: Ligue para o artigo aparecer na página /guia/.
-        type: boolean
-        default: false
+        default: Para empresas
       - name: image
         label: Imagem de capa (opcional)
         type: image
@@ -50,11 +45,10 @@ content:
         label: Descrição da imagem
         description: Descreva a imagem para pessoas que usam leitores de tela.
         type: string
-      - name: published
-        label: Publicar no site
-        description: Desligado = rascunho. Ligue apenas após revisar. Salvar na versão publicada do repositório atualiza o site.
-        type: boolean
-        default: false
+      - name: cover_text
+        label: Texto da capa (frase curta, opcional)
+        description: Frase curta que aparece na capa do card quando não há imagem. Ex.: Custo da equipe.
+        type: string
       - name: body
         label: Texto do artigo
         type: rich-text

@@ -7,7 +7,6 @@ permalink: /sitemap.xml
   <url><loc>{{ '/' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/empresas/' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/mensal/' | absolute_url | xml_escape }}</loc></url>
-  <url><loc>{{ '/guia/' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/blog/' | absolute_url | xml_escape }}</loc></url>
   {% for post in site.posts %}{% unless post.published == false %}
   <url><loc>{{ post.url | absolute_url | xml_escape }}</loc></url>

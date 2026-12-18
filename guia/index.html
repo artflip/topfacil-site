@@ -1,37 +1,14 @@
----
-layout: blog
-title: Guia do alojamento em Luís Eduardo Magalhães
-description: Guias práticos sobre custos, contrato mensal, estrutura e escolha de alojamento para equipes e profissionais em Luís Eduardo Magalhães.
----
-<section class="blog-hero">
-  <div class="container">
-    <p class="eyebrow">GUIA TOPFÁCIL</p>
-    <h1>Guia para alojar<br><span>equipes e profissionais.</span></h1>
-    <p class="blog-intro">Respostas práticas sobre custos, contrato mensal, estrutura e escolha de alojamento em Luís Eduardo Magalhães.</p>
-  </div>
-</section>
-<section class="container blog-list" aria-labelledby="guias">
-  <div class="blog-section-heading"><h2 id="guias">Guias e respostas</h2><span>PLANEJAMENTO E CUSTOS</span></div>
-  {% assign guide_posts = site.posts | where_exp: "post", "post.guide == true" %}
-  {% if guide_posts.size > 0 %}
-  <div class="post-grid">
-    {% for post in guide_posts %}
-    <article class="post-card{% if forloop.first %} featured-post{% endif %}">
-      {% if post.image and post.image != '' %}
-      <img class="post-card-image" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy" width="720" height="450">
-      {% else %}<div class="post-card-placeholder" aria-hidden="true"><span>TopFácil</span><span>Uma boa base.<br>Um novo começo.</span></div>{% endif %}
-      <div class="post-card-content">
-        <div class="post-meta"><span>{{ post.category | default: 'Guia' | escape }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d/%m/%Y' }}</time></div>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-        <p>{{ post.description | escape }}</p>
-        <span class="read-more" aria-hidden="true">Ler guia <span>↗</span></span>
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-  {% else %}
-  <div class="blog-empty"><h3>O primeiro guia está a caminho.</h3><p>Em breve, respostas práticas para planejar o alojamento da sua equipe em Luís Eduardo Magalhães.</p></div>
-  {% endif %}
-  <p class="page-links"><a href="/empresas/">Alojamento para empresas ↗</a><a href="/mensal/">Hospedagem mensal ↗</a><a href="/blog/">Todos os artigos do blog ↗</a></p>
-</section>
-{% include blog-cta.html %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redirecionando para o Blog | TopFácil Alojamentos</title>
+  <meta http-equiv="refresh" content="0; url=/blog/">
+  <link rel="canonical" href="https://topfacilalojamentos.com.br/blog/">
+  <meta name="robots" content="noindex, follow">
+</head>
+<body>
+  <p>O Guia agora faz parte do Blog. <a href="/blog/">Ir para o Blog da TopFácil</a>.</p>
+</body>
+</html>
